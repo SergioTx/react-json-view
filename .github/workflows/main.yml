@@ -58,7 +58,7 @@ jobs:
           node-version: lts/*
           registry-url: https://registry.npmjs.org
       - name: Install npm CLI with staged publishing
-        run: npm install --global npm@12.2.0
+        run: npm install --global npm@12.2.3
       - name: Setup PNPM
         uses: pnpm/action-setup@v6
       - name: Install
